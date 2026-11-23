@@ -34,7 +34,7 @@
 			]
 		},
 		"EXT_foundation_colormanagement":{
-			"postExposure":1,
+			"postExposure":3,
 			"sdr":"SDR / AgX / No Look",
 			"hdr":"HDR / ACES 1.3 - HDR 1000 nits / No Look"
 		}
